@@ -1,0 +1,30 @@
+MOCK INTERVIEW - LOGISTICS COORDINATOR
+This is a simulated interview prepared with AI. Candidate answers are based only on the provided partner CV.
+
+QUESTION 1
+Recruiter: Can you tell me about yourself and your experience in logistics?
+Candidate: I have nine years of logistics experience at Kuiper Stellar Transport, including four years as a logistics operative and five years as a warehouse manager. In my current role, I manage a 3,000-square-metre warehouse and a team of eight people.
+
+QUESTION 2
+Recruiter: Can you describe an improvement you have made to warehouse operations?
+Candidate: I introduced new stock-tracking software at Kuiper Stellar Transport. This reduced inventory errors by 30%. I would use the same careful approach to identify opportunities to improve accuracy and delivery performance.
+
+QUESTION 3
+Recruiter: How does your experience prepare you to coordinate deliveries and work with carriers?
+Candidate: I organise schedules and deliveries to four planets and negotiate with three partner carriers. These responsibilities have helped me develop organisation and communication skills relevant to coordinating suppliers and logistics flows.
+
+QUESTION 4
+Recruiter: What is your experience with software and performance figures?
+Candidate: I use GalacticStock for stock management and I am comfortable with spreadsheet formulas and pivot tables. I also have practical experience in warehouse stock tracking and quality control. I would learn your company's specific performance indicators and processes.
+
+QUESTION 5
+Recruiter: You would manage five order pickers. What relevant management experience do you bring?
+Candidate: I currently manage a warehouse team of eight people, and in an earlier logistics role I trained new starters. I would use that experience to organise the team's work clearly and support accurate order picking. I would also learn the specific needs of your three workshops.
+
+RECRUITER'S FEEDBACK
+- Strengths:
+  1. Relevant hands-on logistics and management experience, including leading eight people.
+  2. Specific, measurable improvement: a 30% reduction in inventory errors.
+- Areas for improvement:
+  1. Give a fuller real example of how a difficult delivery or carrier negotiation was handled, without inventing details.
+  2. Explain more clearly how the existing skills would transfer to the three-workshop environment at Magrathea Planet Works.
