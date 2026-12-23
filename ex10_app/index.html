@@ -1,1 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Magrathea Move</title>
+<style>
+:root{--bg:#eef3f6;--card:#fff;--ink:#17283a;--muted:#5d6d7e;--main:#0f6e78;--accent:#f2b134}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,sans-serif}
+main{max-width:640px;margin:0 auto;padding:20px 14px}
+header{background:var(--main);color:#fff;border-radius:16px;padding:20px}
+h1{margin:0 0 4px;font-size:1.6rem}
+.clock{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:14px;text-align:center}
+.clock div{background:#ffffff1f;border-radius:10px;padding:8px 2px}
+.clock b{display:block;font-size:clamp(1.4rem,7vw,2.4rem);color:var(--accent)}
+section{background:var(--card);border-radius:16px;padding:18px;margin-top:14px}
+.bar{height:14px;background:#dde6ea;border-radius:9px;overflow:hidden}
+#fill{height:100%;width:0;background:var(--accent);transition:width .3s}
+.add{display:flex;gap:8px;margin-top:16px}
+input[type=text]{flex:1;min-width:0;padding:10px;border:1px solid #b8c6ce;border-radius:8px;font:inherit}
+button{border:0;border-radius:8px;padding:10px 14px;background:var(--main);color:#fff;font:inherit;cursor:pointer}
+ul{list-style:none;padding:0;margin:14px 0 0}
+li{display:flex;align-items:center;gap:10px;padding:10px 0;border-top:1px solid #e3eaee}
+li label{flex:1;display:flex;gap:10px;align-items:center;min-width:0;overflow-wrap:anywhere}
+li input{width:20px;height:20px;flex:none}
+li.done span{text-decoration:line-through;color:var(--muted)}
+li button{background:none;color:#b03a2e;padding:4px 8px}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Magrathea Move</h1>
+    <div>Moving day: 27 January 2027, 8:00 am</div>
+    <div class="clock">
+      <div><b id="d">0</b>days</div>
+      <div><b id="h">0</b>hours</div>
+      <div><b id="m">0</b>minutes</div>
+      <div><b id="s">0</b>seconds</div>
+    </div>
+  </header>
+  <section>
+    <div id="percent">0% done</div>
+    <div class="bar"><div id="fill"></div></div>
+    <form class="add" id="form">
+      <input type="text" id="text" placeholder="New task, e.g. Pack the lamps" aria-label="New task">
+      <button>Add task</button>
+    </form>
+    <ul id="list"></ul>
+  </section>
+</main>
+<script>
+// Moving date (month 0 = January)
+const moveDate = new Date(2027, 0, 27, 8, 0, 0);
 
+function countdown() {
+  const left = Math.max(0, Math.floor((moveDate - new Date()) / 1000));
+  document.getElementById('d').textContent = Math.floor(left / 86400);
+  document.getElementById('h').textContent = Math.floor(left / 3600) % 24;
+  document.getElementById('m').textContent = Math.floor(left / 60) % 60;
+  document.getElementById('s').textContent = left % 60;
+}
+countdown();
+setInterval(countdown, 1000);
+
+// Tasks are saved in the browser (localStorage)
+let tasks = [];
+try { tasks = JSON.parse(localStorage.getItem('moveTasks')) || []; } catch (e) {}
+
+function save() {
+  try { localStorage.setItem('moveTasks', JSON.stringify(tasks)); } catch (e) {}
+}
+
+function show() {
+  const list = document.getElementById('list');
+  list.innerHTML = '';
+  tasks.forEach((task, i) => {
+    const li = document.createElement('li');
+    const label = document.createElement('label');
+    const box = document.createElement('input');
+    const span = document.createElement('span');
+    const del = document.createElement('button');
+    box.type = 'checkbox';
+    box.checked = task.done;
+    box.onchange = () => { task.done = box.checked; save(); show(); };
+    span.textContent = task.text;
+    del.textContent = 'Delete';
+    del.onclick = () => { tasks.splice(i, 1); save(); show(); };
+    if (task.done) li.className = 'done';
+    label.append(box, span);
+    li.append(label, del);
+    list.append(li);
+  });
+  const done = tasks.filter(t => t.done).length;
+  const percent = tasks.length ? Math.round(done / tasks.length * 100) : 0;
+  document.getElementById('percent').textContent = percent + '% done (' + done + ' of ' + tasks.length + ' tasks)';
+  document.getElementById('fill').style.width = percent + '%';
+}
+
+document.getElementById('form').onsubmit = e => {
+  e.preventDefault();
+  const input = document.getElementById('text');
+  const text = input.value.trim();
+  if (!text) return;
+  tasks.push({ text: text, done: false });
+  input.value = '';
+  save();
+  show();
+};
+show();
+</script>
+</body>
+</html>
