@@ -1,0 +1,25 @@
+ITEM 1: Comfortable Family Sofa
+
+- Description: A comfortable three-seat sofa in good
+  condition. It has been used for three years and
+  has minor signs of wear. Perfect for a living room.
+
+- Price: 180 Galactic Credits
+
+
+ITEM 2: Wooden Dining Table
+
+- Description: A practical wooden dining table
+  suitable for four people. It is strong and
+  functional, with a few scratches on the surface.
+
+- Price: 95 Galactic Credits
+
+
+ITEM 3: Modern Desk Lamp
+
+- Description: A modern LED desk lamp in excellent
+  working condition. It provides bright lighting
+  and is ideal for studying or working.
+
+- Price: 35 Galactic Credits
