@@ -1,0 +1,66 @@
+1. SPENDING BY CATEGORY
+
+| Category | 3 months ago (EUR) | 2 months ago (EUR) | Last month (EUR) | Total (EUR) |
+|---|---:|---:|---:|---:|
+| Education | 0.00 | 0.00 | 87.60 | 87.60 |
+| Food | 756.95 | 847.60 | 760.60 | 2,365.15 |
+| Health | 23.80 | 0.00 | 15.40 | 39.20 |
+| Housing and utilities | 2,205.40 | 2,212.10 | 2,198.60 | 6,616.10 |
+| Insurance | 134.00 | 134.00 | 134.00 | 402.00 |
+| Leisure | 46.00 | 342.90 | 0.00 | 388.90 |
+| Moving | 0.00 | 0.00 | 54.90 | 54.90 |
+| Subscriptions | 165.97 | 165.97 | 198.96 | 530.90 |
+| Transport | 164.40 | 208.80 | 164.40 | 537.60 |
+| **Total** | **3,496.52** | **3,911.37** | **3,614.46** | **11,022.35** |
+
+Income is excluded from spending: EUR 6,000.00 in each month.
+All negative account amounts are presented as positive expenses.
+Category choices: school canteen and restaurants are food; electricity and parking are housing/utilities; school supplies are education; moving boxes are one-off moving costs.
+Raw statement amounts are included in the table, including suspected duplications until the bank confirms them.
+
+2. ANOMALIES
+
+| Date (relative month/day) | Label | Amount (EUR) | Problem |
+|---|---|---:|---|
+| 3 months ago, day 12 | DD STREAMGALAXY | 12.99 | Two identical charges on the same day; investigate one possible extra charge. |
+| 2 months ago, day 12 | DD STREAMGALAXY | 12.99 | Two identical charges on the same day again; investigate one possible extra charge. |
+| 2 months ago, day 14 | CARD HYPERION SUPERMARKET | 132.40 | Two identical transactions on one day; could be a duplicate but verify receipts first. |
+| Last month, day 12 | DD STREAMGALAXY | 15.99 and 12.99 | Two payments with different prices on same day; check for multiple plans and price change. |
+
+The CSV provides relative months and day numbers, not full calendar dates. Do not invent exact dates.
+Do not delete or reverse any charge without bank/merchant confirmation.
+
+3. SAVINGS
+
+| Saving | Calculation | Gain over a year (EUR) |
+|---|---|---:|
+| Cancel Light City fitness club on moving | 45.00 x 12 | 540.00 |
+| Cancel Light City parking after moving | 60.00 x 12 | 720.00 |
+| Stop one duplicate StreamGalaxy charge if confirmed | 12.99 x 12 | 155.88 |
+| **Total potential annual savings** | 540 + 720 + 155.88 | **1,415.88** |
+
+These are annualised run-rate estimates if the changes applied for 12 whole months; actual first-year savings depend on the move date and whether the duplicates are confirmed.
+
+4. MONTHLY BUDGET ON MAGRATHEA
+
+| Item | Monthly amount (EUR) | Comment |
+|---|---:|---|
+| New rent (charges included) | 1,650.00 | Given in the assignment; check whether electricity is included. |
+| Food (corrected 3-month average) | 744.25 | (2365.15 - 132.40 suspected supermarket duplicate) / 3 = 744.25. |
+| Transport: fuel only | 83.20 | (68.40 + 112.80 + 68.40) / 3; old Light City transport passes excluded; new local travel unknown. |
+| Insurance (existing amounts, review) | 134.00 | 42 + 38 + 54; these policies may change after moving. |
+| Subscriptions (one StreamGalaxy, Prime retained) | 138.97 | 35 broadband + 50 mobile + 9.99 music + 13.99 one StreamGalaxy average + 29.99 Galactic Prime. |
+| Leisure (3-month average) | 129.63 | (46 + 342.90) / 3, including holiday club expense. |
+| Health (3-month average) | 13.07 | (23.80 +15.40) / 3. |
+| Education / school supplies (average) | 29.20 | 87.60 / 3; future school costs unknown. |
+| Light City gym, parking, transport passes | 0.00 | Assumed stopped; replacement transport / fitness costs not known. |
+| One-time moving supplies (not monthly) | 0.00 | Excluded 54.90 in one-off boxes. |
+| **Total known/estimated monthly costs** | **2,922.32** | Excludes unknown new-local costs. |
+
+Forecast replaces old EUR 2,050 rent with EUR 1,650 including charges; assumes old Light City parking and passes will stop.
+Unknown costs (such as any electricity billed separately, new local transit and new insurance quotes) must be added when available.
+Projected monthly income, if both salaries continue unchanged: EUR 6,000; this is an assumption, not guaranteed.
+This forecast is a planning estimate, not a verified statement of future prices.
+
+CHART
+chart.png shows the original 3-month spending by category, including charges flagged for review.
