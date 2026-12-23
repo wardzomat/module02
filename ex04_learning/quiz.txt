@@ -1,0 +1,24 @@
+QUESTION 1
+- Question: A pizza has 8 equal slices. You eat 3. What fraction did you eat?
+- AI's answer: 3/8
+- Check: ✅ correct - verified: 3 eaten slices / 8 total slices = 3/8.
+
+QUESTION 2
+- Question: Which fraction is equal to 2/4?
+- AI's answer: 1/2
+- Check: ✅ correct - verified: 2/4 = (2 divided by 2)/(4 divided by 2) = 1/2.
+
+QUESTION 3
+- Question: Which fraction is larger: 2/3 or 3/5?
+- AI's answer: 2/3
+- Check: ✅ correct - verified: 2/3 = 10/15 and 3/5 = 9/15, so 2/3 is larger.
+
+QUESTION 4
+- Question: You have 12 marbles and give away 1/4. How many marbles do you give?
+- AI's answer: 3 marbles
+- Check: ✅ correct - verified: 12 divided by 4 = 3.
+
+QUESTION 5
+- Question: What is 1/2 + 1/4?
+- AI's answer: 3/4
+- Check: ✅ correct - verified: 1/2 = 2/4; 2/4 + 1/4 = 3/4.
