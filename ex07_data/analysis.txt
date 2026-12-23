@@ -1,0 +1,36 @@
+CLEANING DONE
+- Original records: 68; unique records remaining: 61.
+- Duplicates removed: 7; removed IDs: 1008, 1039, 1040, 1063, 1064, 1065, 1066.
+- Duplicate criteria: same normalized client name, planet, last-order date, and last-year revenue, despite different IDs. Original file preserved for audit.
+- Planet aliases standardized to six named planets; leading/trailing spaces and name capitalization normalized.
+- Dates converted to YYYY-MM-DD. Two-digit 16/17/18 years interpreted as 7416/7417/7418 from the exercise calendar.
+- Revenue strings normalized to plain numeric euro amounts (no EUR or currency symbol). Missing revenue remains blank, not zero.
+- Status standardized to active or inactive (case-insensitive, including yes/no and French actif/inactif).
+- Missing contact fields kept blank; no contact information invented.
+- Some candidate duplicates have different IDs. Verify identity with Marek before irreversible deletions.
+
+ACTIVE CLIENTS TO FOLLOW UP
+The following clients are active and last ordered before 7418-01-01 (no order recorded since the start of 7418).
+| id | Client | Planet |
+|---|---|---|
+| 1002 | Space Zenith | Betelgeuse V |
+| 1003 | Studio Zenith | Betelgeuse V |
+| 1007 | Gallery Arcturus | Betelgeuse V |
+| 1013 | Studio Celestial | Betelgeuse V |
+| 1017 | Decor Nebula | Ursa Minor Beta |
+| 1020 | Studio Quasar | Ursa Minor Beta |
+| 1022 | Space Comet | Ursa Minor Beta |
+| 1023 | Counter Zenith | Ursa Minor Beta |
+| 1053 | Workshop Eclipse | Han Wavel |
+| 1054 | Boutique Of The North | Han Wavel |
+
+RECOMMENDATIONS FOR MAREK
+1. Prioritise outreach to the active clients in the follow-up list, because their last recorded order was before 7418. Check if their accounts need reactivation and verify their current needs.
+2. Focus retention efforts on the high-revenue accounts in the top-five chart. The largest individual recorded client revenue was EUR 83,963.23 (Decor Arcturus). Losing such accounts could materially affect sales.
+3. Plan planet-specific account coverage around the revenue-by-planet and status charts. Santraginus V has the highest recorded total revenue (EUR 246,952.27); Ursa Minor Beta has the most unique client records (16). Repair missing emails before campaigns.
+
+NOTES
+- Revenue aggregates exclude missing figures; do not treat them as actual zero sales.
+- Dataset only contains a last_order date and revenue_last_year field, not full order history. The follow-up list uses last_order before 7418-01-01 as the available proxy.
+- Three chart files: revenue_by_planet.png; top_5_clients.png; client_status_by_planet.png.
+- All statistics based on cleaned_clients.csv, not the raw duplicate-containing source.
